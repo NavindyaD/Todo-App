@@ -1,0 +1,38 @@
+.App {
+  min-height: 100vh;
+}
+
+.main-content {
+  padding: 40px 0;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.form-section {
+  position: sticky;
+  top: 20px;
+}
+
+.tasks-section {
+  min-height: 400px;
+}
+
+@media (max-width: 768px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .form-section {
+    position: static;
+  }
+  
+  .main-content {
+    padding: 20px 0;
+  }
+}
